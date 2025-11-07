@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <style>
+    body {
+      width: 100%;
+      height: 100vh;
+      margin: 0;
+      background-image: linear-gradient(135deg, #000000, #8B0000, #660000);
+      background-attachment: fixed;
+      background-size: cover;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      background: linear-gradient(90deg, #1a0000, #330000);
+      box-shadow: 0 2px 8px rgba(255, 0, 0, 0.3);
+    }
+
+    .navlink {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navlink a {
+      text-decoration: none;
+      color: #ffcccc;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .navlink a:hover {
+      color: #ff4444;
+    }
+
+    .nav {
+      width: 80px;
+      height: 35px;
+      border-radius: 8px;
+      font-family: inherit;
+      border: 1px solid #ff3333;
+      background-color: #990000;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .nav:hover {
+      background-color: #ff0000;
+      box-shadow: 0 0 10px #ff0000;
+    }
+
+    /* Login form container */
+    .login-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: calc(100vh - 70px);
+    }
+
+    .form-box {
+      background: rgba(26, 0, 0, 0.9);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+      width: 350px;
+      text-align: center;
+    }
+
+    .form-box h2 {
+      margin-bottom: 20px;
+      color: #ff5555;
+      font-weight: 700;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .input-group input {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ff4444;
+      background-color: #1a0000;
+      color: white;
+      font-size: 15px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .input-group input:focus {
+      border-color: #ff0000;
+      box-shadow: 0 0 10px #ff0000;
+    }
+
+    .submit-btn {
+      background-color: #990000;
+      border: none;
+      padding: 12px;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+      background-color: #ff0000;
+      box-shadow: 0 0 15px #ff0000;
+    }
+
+    .form-footer {
+      margin-top: 15px;
+      color: #ffcccc;
+      font-size: 14px;
+    }
+
+    .form-footer a {
+      color: #ff4444;
+      text-decoration: none;
+    }
+
+    .form-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .navlink {
+        display: none;
+      }
+
+      .form-box {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="#"><img
+        src="https://img.freepik.com/free-vector/red--black-background_1195-52.jpg"
+        alt="Logo design" style="width: 50px; border-radius: 5px;"></a>
+
+    <ul class="navlink">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="04_layout.html">About</a></li>
+      <li><a href="index3.html">Services</a></li>
+    </ul>
+
+    <div class="btn">
+      <button class="nav">Sign up</button>
+      <button class="nav">Log in</button>
+    </div>
+  </nav>
+
+  <div class="login-container">
+    <div class="form-box">
+      <h2>Welcome Back</h2>
+      <form>
+        <div class="input-group">
+          <input type="email" placeholder="Email Address" required>
+          <input type="password" placeholder="Password" required>
+          
+        </div>
+        <button class="submit-btn" type="submit">Log In</button>
+      </form>
+      <div class="form-footer">
+        Don’t have an account? <a href="signup.html">Sign up</a>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
